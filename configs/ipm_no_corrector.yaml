@@ -1,0 +1,8 @@
+# Omit only the second-order correction; retain adaptive centering.
+instances: [S_seed0, S_seed1, S_seed2, S_seed3, S_seed4, M_seed0, real]
+solvers: [ipm]
+tol: 1.0e-7
+time_limit: 600
+output: results/ipm_no_corrector.csv
+options:
+  ipm: {corrector: false}

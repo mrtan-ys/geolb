@@ -1,0 +1,8 @@
+site_id,city,state,lat,lon,utc_offset_may,base_price_usd_mwh,pue,capacity_weight
+dalles,The Dalles,OR,45.5946,-121.1787,-7,35,1.10,1.0
+sanjose,San Jose,CA,37.3382,-121.8863,-7,60,1.20,1.0
+mesa,Mesa,AZ,33.4152,-111.8315,-7,45,1.25,0.8
+midlothian,Midlothian,TX,32.4824,-96.9945,-5,40,1.15,1.0
+councilbluffs,Council Bluffs,IA,41.2619,-95.8608,-5,35,1.10,1.2
+ashburn,Ashburn,VA,39.0438,-77.4874,-4,50,1.15,1.5
+newyork,New York,NY,40.7128,-74.0060,-4,65,1.30,0.8

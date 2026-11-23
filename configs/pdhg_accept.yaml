@@ -1,0 +1,7 @@
+# PDHG acceptance run: all S seeds, the real case and M_seed0, against HiGHS baselines.
+instances: [S_seed0, S_seed1, S_seed2, S_seed3, S_seed4, real, M_seed0]
+solvers: [pdhg, highs-simplex, highs-ipm, highs-pdlp]
+tol: 1.0e-6
+time_limit: 600
+output: results/pdhg_accept.csv
+options: {}

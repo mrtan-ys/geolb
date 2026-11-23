@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": [
+    "168 unique local weekly hours",
+    "168 hourly count rows",
+    "nonnegative integral counts",
+    "code: continuous UTC week",
+    "code: weekly indices are a permutation",
+    "conv: continuous UTC week",
+    "conv: weekly indices are a permutation",
+    "code profile exactly reconstructed",
+    "conversation profile exactly reconstructed",
+    "total request conservation",
+    "profile normalization",
+    "49 unique continental states and DC",
+    "population positive",
+    "geographic coordinates in bounds",
+    "May timezone assumptions valid",
+    "seven distinct sites with valid modelling parameters",
+    "49 Census source matches",
+    "Census population exact match",
+    "Census coordinates match",
+    "regional weekly demand preserves population shares",
+    "fixed-seed real instance reproducible",
+    "batch is 30 percent of combined load",
+    "real instance feasible and solved by reference"
+  ],
+  "sha256": {
+    "sites.csv": "0fac26f1c578656ccba5e87ba54150014cf33fdd8a303efbb69290a65343fa61",
+    "processed/regions.csv": "5b4bb86d1325819294ca512d229c16c8e97400f922f25c18002dd9448c3be69e",
+    "processed/demand_profile.csv": "b2922db00f159d048f83b520c4c3c25c11919cb60f11daee87152247aeda6a01",
+    "processed/azure_hourly_utc.csv": "58f5dd2737ad59c488da6429faf382945c8f2e94afa50a77796adc1887a4183e"
+  },
+  "population_total": 329260619,
+  "code_requests": 16803695,
+  "conversation_requests": 27303999,
+  "mean_profile": 1.0,
+  "real_lp": {
+    "n": 55874,
+    "m_eq": 8282,
+    "m_ub": 1176,
+    "nnz": 103516
+  },
+  "interactive_load": 168000.0,
+  "batch_load": 72000.0,
+  "batch_fraction_total": 0.3,
+  "forced_nearest_pairs": [],
+  "reference_objective": 140744.18324403113,
+  "reference_kkt": {
+    "primal_res": 1.315203142345743e-16,
+    "pobj": 140744.18324403142,
+    "dual_res": 7.551348974259367e-19,
+    "dobj": 140744.18324403142,
+    "gap": 0.0
+  },
+  "census_source_verified": true,
+  "azure_raw_requests_reaggregated": false,
+  "audit_boundary": "UTC hourly aggregates verified; full raw Azure request traces not downloaded/reaggregated."
+}

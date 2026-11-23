@@ -1,0 +1,167 @@
+{
+  "optimal": {
+    "total": 140744.1832440314,
+    "energy_online": 80232.52768497597,
+    "energy_batch": 21379.812622454734,
+    "network": 39131.84293660071,
+    "unserved_penalty": 0.0,
+    "unserved_units": 0.0,
+    "mean_rtt_ms": 11.64638182636926,
+    "online_units": 168000.0
+  },
+  "nearest_site": {
+    "dmax_ms": 0,
+    "pairs": 49,
+    "n": 24794,
+    "total": 163741.30816495308,
+    "energy_online": 100949.7038650097,
+    "energy_batch": 20875.438104023182,
+    "network": 31540.374407592928,
+    "unserved_penalty": 10375.79178832726,
+    "unserved_units": 674.7829521065999,
+    "mean_rtt_ms": 9.424871804757661,
+    "online_units": 167325.21704789338
+  },
+  "saving_vs_nearest": {
+    "absolute": 22997.12492092169,
+    "relative": 0.14044791249471622
+  },
+  "site_mean_utilization": {
+    "dalles": 0.7335,
+    "sanjose": 0.0397,
+    "mesa": 0.263,
+    "midlothian": 0.6186,
+    "councilbluffs": 0.8854,
+    "ashburn": 0.4944,
+    "newyork": 0.0028
+  },
+  "site_hours_at_capacity": {
+    "dalles": 86,
+    "sanjose": 1,
+    "mesa": 24,
+    "midlothian": 64,
+    "councilbluffs": 119,
+    "ashburn": 10,
+    "newyork": 0
+  },
+  "binding_capacity_share": 0.2585034013605442,
+  "latency_sweep": [
+    {
+      "dmax_ms": 0,
+      "pairs": 49,
+      "n": 24794,
+      "total": 163741.30816495308,
+      "energy_online": 100949.7038650097,
+      "energy_batch": 20875.438104023182,
+      "network": 31540.374407592928,
+      "unserved_penalty": 10375.79178832726,
+      "unserved_units": 674.7829521065999,
+      "mean_rtt_ms": 9.424871804757661,
+      "online_units": 167325.21704789338
+    },
+    {
+      "dmax_ms": 15,
+      "pairs": 84,
+      "n": 30674,
+      "total": 146175.46823578907,
+      "energy_online": 90255.42606616553,
+      "energy_batch": 21109.387039372996,
+      "network": 34810.65513025053,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 10.360314026860276,
+      "online_units": 168000.0
+    },
+    {
+      "dmax_ms": 20,
+      "pairs": 138,
+      "n": 39746,
+      "total": 141881.50435331996,
+      "energy_online": 82750.1694086591,
+      "energy_batch": 21317.70499679942,
+      "network": 37813.62994786143,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.254056532101616,
+      "online_units": 168000.0
+    },
+    {
+      "dmax_ms": 25,
+      "pairs": 195,
+      "n": 49322,
+      "total": 140759.74289292464,
+      "energy_online": 80302.10071916196,
+      "energy_batch": 21379.180327640937,
+      "network": 39078.46184612173,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.630494597060041,
+      "online_units": 168000.0
+    },
+    {
+      "dmax_ms": 30,
+      "pairs": 234,
+      "n": 55874,
+      "total": 140744.1832440314,
+      "energy_online": 80232.52768497597,
+      "energy_batch": 21379.812622454734,
+      "network": 39131.84293660071,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.64638182636926,
+      "online_units": 168000.0
+    },
+    {
+      "dmax_ms": 40,
+      "pairs": 297,
+      "n": 66458,
+      "total": 140744.1832440314,
+      "energy_online": 80232.52768497597,
+      "energy_batch": 21379.812622454738,
+      "network": 39131.842936600704,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.64638182636926,
+      "online_units": 168000.0
+    },
+    {
+      "dmax_ms": 50,
+      "pairs": 343,
+      "n": 74186,
+      "total": 140744.18324403142,
+      "energy_online": 80232.52768497597,
+      "energy_batch": 21379.812622454738,
+      "network": 39131.84293660071,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.646381826369261,
+      "online_units": 167999.99999999997
+    },
+    {
+      "dmax_ms": 60,
+      "pairs": 343,
+      "n": 74186,
+      "total": 140744.18324403142,
+      "energy_online": 80232.52768497597,
+      "energy_batch": 21379.812622454738,
+      "network": 39131.84293660071,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.646381826369261,
+      "online_units": 167999.99999999997
+    },
+    {
+      "dmax_ms": null,
+      "pairs": 343,
+      "n": 74186,
+      "total": 140744.18324403142,
+      "energy_online": 80232.52768497597,
+      "energy_batch": 21379.812622454738,
+      "network": 39131.84293660071,
+      "unserved_penalty": 0.0,
+      "unserved_units": 0.0,
+      "mean_rtt_ms": 11.646381826369261,
+      "online_units": 167999.99999999997
+    }
+  ]
+}

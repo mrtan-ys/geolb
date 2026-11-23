@@ -1,0 +1,15 @@
+# E3 scaling: one seed per size at 1e-4 (S and M points come from group_main / admm_main).
+# Simplex is limited to sizes it can finish; L is in group_scaling_l.yaml.
+instances: [XS_seed0, {name: SM_seed0, size: SM, seed: 0}, {name: ML_seed0, size: ML, seed: 0}]
+tols: [1.0e-4]
+time_limit: 600
+output: results/group/scaling.csv
+runs:
+  - {label: simplex, solver: simplex, options: {pricing: dantzig, degeneracy_limit: 20, every: 50},
+     only: [XS_seed0, SM_seed0]}
+  - {label: ipm, solver: ipm}
+  - {label: pdhg, solver: pdhg}
+  - {label: admm, solver: admm}
+  - {label: highs-simplex, solver: highs-simplex, options: {threads: 1}}
+  - {label: highs-ipm, solver: highs-ipm, options: {threads: 1}}
+  - {label: highs-pdlp, solver: highs-pdlp, options: {threads: 1}}

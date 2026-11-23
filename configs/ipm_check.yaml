@@ -1,0 +1,11 @@
+# Individual IPM validation. Run with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1.
+instances: [XS_seed0, XS_seed1, XS_seed2, XS_seed3, XS_seed4,
+            S_seed0, S_seed1, S_seed2, S_seed3, S_seed4,
+            M_seed0, M_seed1, M_seed2, M_seed3, M_seed4, real]
+solvers: [highs-ipm, ipm]
+tol: 1.0e-7
+time_limit: 600
+output: results/ipm_check.csv
+options:
+  highs-ipm: {threads: 1}
+  ipm: {}

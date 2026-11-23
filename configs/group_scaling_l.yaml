@@ -1,0 +1,11 @@
+# E3 bonus: L (about 5e6 variables) for the first-order methods and HiGHS, 600 s each.
+instances: [{name: L_seed0, size: L, seed: 0}]
+tols: [1.0e-4]
+time_limit: 600
+output: results/group/scaling.csv
+runs:
+  - {label: pdhg, solver: pdhg}
+  - {label: highs-pdlp, solver: highs-pdlp, options: {threads: 1}}
+  - {label: highs-simplex, solver: highs-simplex, options: {threads: 1}}
+  - {label: admm, solver: admm}
+  - {label: ipm, solver: ipm}

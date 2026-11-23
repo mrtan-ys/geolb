@@ -1,0 +1,32 @@
+instances:
+- {name: S_seed5, size: S, seed: 5}
+- {name: S_seed6, size: S, seed: 6}
+- {name: S_seed7, size: S, seed: 7}
+- {name: S_seed8, size: S, seed: 8}
+- {name: S_seed9, size: S, seed: 9}
+- {name: S_ill_s0, size: S, seed: 0, ill: 3}
+- {name: S_ill_s1, size: S, seed: 1, ill: 3}
+- {name: S_ill_s2, size: S, seed: 2, ill: 3}
+- {name: S_ill_s3, size: S, seed: 3, ill: 3}
+- {name: S_ill_s4, size: S, seed: 4, ill: 3}
+tols: [1.0e-06]
+time_limit: 300
+output: results/group/stability.csv
+runs:
+- label: simplex
+  solver: simplex
+  options: {pricing: dantzig, degeneracy_limit: 20, every: 50}
+  tols: [0.0001, 1.0e-06]
+- label: ipm
+  solver: ipm
+  tols: [0.0001, 1.0e-06]
+- label: pdhg
+  solver: pdhg
+  tols: [0.0001, 1.0e-06]
+- label: admm
+  solver: admm
+  tols: [0.0001, 1.0e-06]
+- label: highs-simplex
+  solver: highs-simplex
+  options: {threads: 1}
+  tols: [0.0001, 1.0e-06]

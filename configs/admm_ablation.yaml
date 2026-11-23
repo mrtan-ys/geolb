@@ -1,0 +1,19 @@
+# Fixed rho starts at the same 0.1 as the main adaptive run.
+# Fixed 0.001 tests a smaller penalty suggested by development pilots.
+instances: [S_seed0, S_seed1, S_seed2, S_seed3, S_seed4, M_seed0, real]
+tolerances: [1.0e-4]
+time_limit: 600
+output: results/admm_ablation.csv
+variants:
+  - name: fixed-rho
+    solver: admm
+    options: {rho: 0.1, rho_adapt: false}
+  - name: fixed-small-rho
+    solver: admm
+    options: {rho: 0.001, rho_adapt: false}
+  - name: no-relaxation
+    solver: admm
+    options: {alpha: 1.0}
+  - name: no-scaling
+    solver: admm
+    options: {scaling: false}

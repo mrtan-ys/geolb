@@ -1,0 +1,17 @@
+# E4 for member C: one switch changed at a time from the default restarted PDHG.
+instances: [S_seed0, S_seed1, S_seed2, S_seed3, S_seed4, real, M_seed0]
+tols: [1.0e-6]
+time_limit: 300
+output: results/group/pdhg_ablation.csv
+runs:
+  - {label: default, solver: pdhg}
+  - {label: restart-none, solver: pdhg, options: {restart: none}}
+  - {label: restart-fixed, solver: pdhg, options: {restart: fixed}}
+  - {label: restart-last-iterate, solver: pdhg, options: {restart_to_average: false}}
+  - {label: precond-none, solver: pdhg, options: {precondition: none}}
+  - {label: precond-ruiz, solver: pdhg, options: {precondition: ruiz}}
+  - {label: precond-pock, solver: pdhg, options: {precondition: pock}}
+  - {label: step-constant, solver: pdhg, options: {step_policy: constant}}
+  - {label: fixed-primal-weight, solver: pdhg, options: {adaptive_weight: false}}
+  - {label: default, solver: pdhg, tols: [1.0e-4]}
+  - {label: float32, solver: pdhg, options: {dtype: float32}, tols: [1.0e-4]}

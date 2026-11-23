@@ -1,0 +1,41 @@
+[project]
+name = "geolb"
+version = "0.1.0"
+description = "Geographical load balancing for cloud data centers as a linear program, with simplex, interior-point, PDHG and ADMM solvers"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "highspy>=1.7",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "cupy-cuda12x>=14.2.0",
+    "nvidia-cublas-cu12>=12.9.3.13",
+    "nvidia-cuda-nvrtc-cu12>=12.9.86",
+    "nvidia-cuda-runtime-cu12>=12.9.79",
+    "nvidia-cusparse-cu12>=12.5.10.65",
+    "nvidia-nvjitlink-cu12>=12.9.86",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geolb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"

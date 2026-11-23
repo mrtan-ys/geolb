@@ -1,0 +1,60 @@
+{
+  "status": "optimal",
+  "requested_tol": 1e-06,
+  "obj": 140744.0620582067,
+  "reference_obj": 140744.18324403113,
+  "rel_obj_err": 8.610299949691196e-07,
+  "min_x": -0.00019489169149876712,
+  "max_eq_violation": 0.00015099362696968655,
+  "max_capacity_violation": 0.00015074898095690514,
+  "online_cost": 119364.38940869983,
+  "batch_cost": 21379.848316933192,
+  "unserved_penalty": -0.17566742629003015,
+  "unserved_signed_total": -0.009225843770331744,
+  "unserved_positive_total": 0.07641761787656987,
+  "online_demand_total": 168000.0,
+  "sites": [
+    {
+      "site": "dalles",
+      "online": 23381.86568009136,
+      "batch": 28265.568934283372,
+      "mean_utilization": 0.7334805301225847
+    },
+    {
+      "site": "sanjose",
+      "online": 2448.096769736012,
+      "batch": 346.02661493688817,
+      "mean_utilization": 0.03968125651777062
+    },
+    {
+      "site": "mesa",
+      "online": 9598.299348335691,
+      "batch": 5215.237870583461,
+      "mean_utilization": 0.2629714625094695
+    },
+    {
+      "site": "midlothian",
+      "online": 31856.79699594951,
+      "batch": 11700.070724492669,
+      "mean_utilization": 0.6185808581705875
+    },
+    {
+      "site": "councilbluffs",
+      "online": 50514.81714970013,
+      "batch": 24299.735141721423,
+      "mean_utilization": 0.8854105062739276
+    },
+    {
+      "site": "ashburn",
+      "online": 50044.384088965744,
+      "batch": 2173.3413772283793,
+      "mean_utilization": 0.4943864136100402
+    },
+    {
+      "site": "newyork",
+      "online": 155.75841852710786,
+      "batch": 0.018243261145344844,
+      "mean_utilization": 0.002765363597492542
+    }
+  ]
+}

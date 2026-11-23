@@ -1,0 +1,7 @@
+# Quick check that instances, baselines and the result pipeline work end to end.
+instances: [XS_seed0, S_seed0, real]
+solvers: [highs-simplex, highs-ipm, highs-pdlp, simplex, ipm, pdhg, admm]
+tol: 1.0e-6
+time_limit: 600
+output: results/smoke.csv
+options: {}  # per-solver keyword options, e.g. {pdhg: {restart: adaptive}}

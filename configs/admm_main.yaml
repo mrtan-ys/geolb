@@ -1,0 +1,14 @@
+# Main D experiments: five independent synthetic seeds, plus the real-data case.
+# All variants run sequentially, with one numerical-library thread.
+instances: [S_seed0, S_seed1, S_seed2, S_seed3, S_seed4, M_seed0, M_seed1, M_seed2, M_seed3, M_seed4, real]
+tolerances: [1.0e-4, 1.0e-6]
+time_limit: 600
+output: results/admm_main.csv
+variants:
+  - name: adaptive
+    solver: admm
+    options: {rho: 0.1, rho_adapt: true, alpha: 1.6, scaling: true}
+  - name: highs-simplex
+    solver: highs-simplex
+  - name: highs-ipm
+    solver: highs-ipm

@@ -1,0 +1,31 @@
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Local/editor files
+.DS_Store
+*.swp
+*.swo
+
+# Raw downloads and generated instances
+data/raw/
+data/instances/*.npz
+
+# Generated plots and report material (kept out of this repository)
+reports/
+results/figures/
+results/group/figures/
+results/group/logs/
+results/pdhg_accept/
+
+# Per-run histories that are not part of the committed result summaries
+results/group/sensitivity/
+results/group/stability/
+results/group/pdhg_ablation/
+results/group/scaling/
+results/simplex_check/
+results/simplex_ablation/
+results/simplex/
